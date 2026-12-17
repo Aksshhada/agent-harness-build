@@ -6,7 +6,7 @@ from openai import OpenAI
 
 # One client. Point it at any OpenAI-compatible server (Ollama here).
 client = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama")
-MODEL = "qwen3.5:4b"
+MODEL = "qwen3.5:2b"
 
 
 def chat(user_message: str) -> str:
