@@ -28,4 +28,3 @@ if __name__ == "__main__":
             print("\nassistant:", chat(question))
     except (EOFError, KeyboardInterrupt):
         print("\nbye!")
-
